@@ -5,7 +5,6 @@ This guide explains how to create user-defined templates in the **DataPLAN** too
 
 ## 1. Setting Up a User-Defined Template
 
-### Step 1: Start Editing the Template
 1. Navigate to the **Templates** tab in the DataPLAN tool.
 2. Select **User-defined template** from the navigation bar.
 3. Click the dotted box to start editing your template (see example interface below).
