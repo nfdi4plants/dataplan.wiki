@@ -1,5 +1,3 @@
-# User Guide for Generating User-Defined Templates in DataPLAN Tool
-
 ## Introduction
 This guide explains how to create user-defined templates in the **DataPLAN** tool, focusing on using the **User-defined template editor**. It provides steps for editing templates directly within the tool and saving the final version.
 
