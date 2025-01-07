@@ -40,11 +40,11 @@ This guide explains how to create user-defined templates in the **DataPLAN** too
 ### Conditional Placeholder Reference Table
 | Placeholder              | Conditional Behavior                                                        |
 |--------------------------|-----------------------------------------------------------------------------|
-| `if#$_EU`                | Shows the content between `#if$_EU` and `#endif$_EU` if the checkbox is selected.          |
-| `if!$_ACRONYM`           | Displays the content between `#if!$_ACRONYM` and `#endif!$_ACRONYM` if the checkbox is NOT selected. |
-| `if$_UPDATE`             | Displays content between `#if$_UPDATE` and `#endif$_UPDATE` if the checkbox is selected.     |
-| `if$_PROTECT`            | Shows content related to data protection between `#if$_PROTECT` and `#endif$_PROTECT`.       |
-| `if$_DATAPLANT`          | Displays references to DataPLANT standards if the checkbox is selected.                       |
+| `#if$_EU`  ...   `#endif$_EU`            | Shows the content between `#if$_EU` and `#endif$_EU` if the checkbox is selected.          |
+| `#if!$_ACRONYM`  ...  `#endif!$_ACRONYM`            | Displays the content between `#if!$_ACRONYM` and `#endif!$_ACRONYM` if the checkbox is NOT selected. |
+| `#if$_UPDATE`  ...   `#endif!$_UPDATE`             | Displays content between `#if$_UPDATE` and `#endif$_UPDATE` if the checkbox is selected.     |
+| `#if$_PROTECT`  ...   `#endif!$_PROTECT`            | Shows content related to data protection between `#if$_PROTECT` and `#endif$_PROTECT`.       |
+| `#if$_DATAPLANT`  ...  `#endif!$_DATAPLANT`           | Displays references to DataPLANT standards if the checkbox is selected.                       |
 
 ### Mechanism of Placeholders
 1. **Simple Placeholder (`$_PLACEHOLDER`):** Replaced directly by user input provided in the tool.
