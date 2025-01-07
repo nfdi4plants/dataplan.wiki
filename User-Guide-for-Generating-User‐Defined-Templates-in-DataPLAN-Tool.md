@@ -55,5 +55,25 @@ This guide explains how to create user-defined templates in the **DataPLAN** too
 
 ---
 
-## 3. Conclusion
+### 3. Exporting and Importing User-Defined Templates
+
+#### Exporting Templates
+
+Exporting a user-defined template follows the same steps as exporting a normal template:
+
+1. Go to the **Export** menu in the navigation bar.
+2. Select the desired export format (e.g., JSON).
+3. Save the file to your local storage.
+
+#### Importing Templates
+
+1. Go to the **Import** menu in the navigation bar.
+2. Select the template file you want to import.
+3. If the imported template includes a `templatetext`, the system will compare it with the current cache.
+4. Choose **All cache overwrite** to import and overwrite the existing cache.
+5. The imported template will then be available in the **User-defined template** section for further editing.
+
+
+
+## 4. Conclusion
 This guide provides a quick approach to customizing user-defined templates in the DataPLAN tool. Use the interface to modify and save your template without editing JSON files. Always test your template before finalizing to ensure proper rendering of dynamic content.
