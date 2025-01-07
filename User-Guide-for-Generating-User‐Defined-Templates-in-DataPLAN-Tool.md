@@ -10,7 +10,8 @@ This guide explains how to create user-defined templates in the **DataPLAN** too
 3. Click the dotted box to start editing your template (see example interface below).
 
   
-![image](https://github.com/user-attachments/assets/f51bf6b2-6425-4fe1-986f-de0119dcfa90)
+![image](https://github.com/user-attachments/assets/9d5a637d-c4d2-4a45-aedb-fd0f693df231)
+
 
 
 4. Use the buttons for pre-defined templates (e.g., H2020 DMP, Horizon Europe DMP) if you want to reuse content.
